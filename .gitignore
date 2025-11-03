@@ -1,0 +1,7 @@
+# Arquivos de configuração local
+.env
+
+# Arquivos de log e temporários
+*.log
+*.tmp
+update_password.php
